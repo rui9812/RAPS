@@ -1,0 +1,6 @@
+anthropic==2.18.0
+openai==3.66.0
+numpy==2.5.5
+sentence-transformers==6.3.0
+elasticsearch==8.15.1
+pyarrow==22.0.0
